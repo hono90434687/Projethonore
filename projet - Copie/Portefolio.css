@@ -1,0 +1,32 @@
+/* Styles globaux */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    scroll-behavior: smooth;
+}
+
+/* Image de fond pour le Hero (Thématique Agriculture/Tech) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=1200') no-repeat center center/cover;
+    min-height: 80vh;
+}
+
+/* Animations et effets au survol des cartes */
+.custom-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(25, 135, 84, 0.15) !important;
+}
+
+/* Ajustements des sections */
+section {
+    scroll-margin-top: 70px;
+}
+
+.badge {
+    font-weight: 500;
+}
